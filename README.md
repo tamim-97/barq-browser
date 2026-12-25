@@ -45,10 +45,13 @@
 - **تحتاج هواي؟** اكتب العدد، لحد 50 بروفايل مرة وحدة.
 - **عندك كوكيز؟** افتح تفاصيل البروفايل واستوردها بصيغة JSON أو Netscape.
 - **ترتيب:** سوي مجموعات، وتطلع بالشريط فوك.
+- **تحديد الكل:** حدد اللي تريده بأي قائمة، وشغّله أو وقفه أو امسحه مرة وحدة. **Shift** ويا الضغط يحدد مجموعة ورا بعض.
+
+<p align="center" dir="rtl"><img src="docs/select.png" width="760" alt="تحديد أكثر من بروفايل، وشريط التشغيل والحذف"></p>
 
 <h2 id="proxy">البروكسيات</h2>
 
-من صفحة **الشبكة** ضيف بروكسي، أو استورد ملفات TXT و CSV. يدعم HTTP و HTTPS و SOCKS4 و SOCKS5، ويفحصها ويبين البلد والسرعة.
+من صفحة **الشبكة** ضيف بروكسي، أو استورد ملفات TXT و CSV. يدعم HTTP و HTTPS و SOCKS4 و SOCKS5، ويفحصها ويبين البلد والسرعة. زر **حدد اللي ما يستجيب** يخليك تمسح الخربانة مرة وحدة.
 
 <p align="center" dir="rtl"><img src="docs/network.png" width="760" alt="صفحة الشبكة (الأرقام للتوضيح)"></p>
 
@@ -75,7 +78,7 @@
 </details>
 <details><summary><b>حذفت بروفايل بالغلط؟</b></summary>
 
-ترجعه من الإعدادات، **استرجاع بروفايل محذوف**، خلال 30 يوم.
+ترجعه من الإعدادات، صفحة **المحذوفات**، خلال 30 يوم.
 
 </details>
 <details><summary><b>شلون أتأكد إن الملف أصلي؟</b></summary>
@@ -130,6 +133,7 @@ Get-FileHash "$HOME\Downloads\BarqBrowser-Setup.exe"
 1. Download the installer (about 11 MB) and run it. If Windows shows a blue warning, choose **More info**, then **Run anyway**. It appears because the app has no paid signature.
 2. When Barq opens, press the download button to get the browser engine. It downloads once, about 1.3 GB, and needs roughly 5 GB of free space.
 3. Press **English** at the top of the app, then **New** to create a profile.
+4. Use **Select all** in any list to start, stop or delete several at once.
 
 <p align="center"><img src="docs/dark-english.png" width="760" alt="Barq Browser in English with the dark theme (sample data)"></p>
 
